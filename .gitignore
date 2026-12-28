@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Local vector database (rebuilt by index.py)
+rag_db/
+
+# Model and cache files
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.onnx
+.cache/
+.ollama/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

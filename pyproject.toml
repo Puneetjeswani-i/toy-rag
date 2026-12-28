@@ -1,0 +1,22 @@
+[project]
+name = "toy-rag"
+version = "0.1.0"
+description = "A small RAG app that answers college and hostel rule questions"
+readme = "README.md"
+authors = [
+    { name = "Puneetjeswani-i" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ollama>=0.6.5",
+    "rank-bm25>=0.2.2",
+    "tokenizers<1",
+]
+
+[project.scripts]
+toy-rag = "toy_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
